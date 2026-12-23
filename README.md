@@ -1,18 +1,53 @@
 # Phantom Kernels
 
-A supply-chain audit of agent-written GPU kernel code, measured on GPU MODE's public
-[KernelBot](https://github.com/gpu-mode/kernelbot) submission corpus
-([`GPUMODE/kernelbot-data`](https://huggingface.co/datasets/GPUMODE/kernelbot-data)).
+Software supply-chain auditing and verification for AI-driven GPU kernel development.
 
-The question: when people and coding agents write GPU kernels, **which external things does the code
-reach for, and who controls those names?** GPU software has no single registry. A working kernel
-may depend on PyPI, a vendor index, a wheel attached to a GitHub release, and a git checkout baked
-into the runner image, and the name you `import` is often not the name you install. That is the
-setting in which package hallucination and dependency confusion are hardest to see.
+Agents now write, run and resubmit GPU kernels in unattended loops. This project asks what that
+code pulls onto the machine it runs on, and who controls each source. It starts from GPU MODE's
+public [KernelBot](https://github.com/gpu-mode/kernelbot) corpus
+([`GPUMODE/kernelbot-data`](https://huggingface.co/datasets/GPUMODE/kernelbot-data)): 455,916
+unique submissions from 1,965 users, 69% of them from 80 accounts that each submitted 1,000 or
+more files. Every submission was analysed as text; none was run.
 
-This extends the method of *Importing Phantoms: Measuring LLM Package Hallucination Vulnerabilities*
-(arXiv 2501.19012) from model outputs on generic prompts to a real corpus of 455,916 kernel
-submissions.
+## What the audit found
+
+Most submissions depend only on well-known packages the runner already provides. The exposure is
+in the rest:
+
+- **About 4,000 submissions download code or binaries directly at run time**, with `git clone`,
+  `wget`, `curl` or a Python HTTP call. [KernelGuard](https://github.com/gpu-mode/kernelguard),
+  the checker that screens submissions, flags 25 of them.
+- **408 load prebuilt binaries from two personal GitHub accounts**, with no checksum that a text
+  search could find. 52 install wheels from an anonymous file host. 145 clone a personal fork in
+  place of the official repository. Whoever controls one of those accounts, or takes it over,
+  decides what runs on the GPU runner.
+- **3,693 submissions run `pip install` at run time.** KernelGuard's install rule flags 44.5% of
+  them. Twelve install `aiter`, which on PyPI is an unrelated person's package and not the AMD
+  library the code imports.
+- **More than half of users import a name that someone else owns on PyPI** (`aiter`, `cutlass`).
+  `cutlass` was unregistered while 65,466 submissions imported it.
+- **Invented package names are rare** in the stored corpus: 19 names in 38 submissions. The
+  problem here is real libraries with confusing or unofficial sources, not hallucination.
+
+Numbers, method and limits are in [`results/FINDINGS.md`](results/FINDINGS.md). Counts describe
+what the code says; the dataset does not record whether a download completed or what the runner's
+network allowed.
+
+## What comes next
+
+The corpus only shows what people chose to submit. The next step is to measure the behaviour
+directly:
+
+1. Have a range of models complete GPU MODE tasks and record which external dependencies they
+   reach for: packages, indexes, repositories and binaries, and which of those could be
+   compromised.
+2. Run the same loops in sandboxes shaped like the KernelBot runner, behind a logging proxy that
+   serves only empty packages, to see how often an agent installs or downloads the wrong thing.
+3. Turn the results into checks that can be reused: stronger install and download rules for
+   KernelGuard, and an import-to-package allowlist for runner images.
+
+The method follows *Importing Phantoms: Measuring LLM Package Hallucination Vulnerabilities*
+(arXiv 2501.19012), moved from generic prompts to GPU kernel code.
 
 ## What is here
 

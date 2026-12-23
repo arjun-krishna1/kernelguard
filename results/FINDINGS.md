@@ -71,6 +71,22 @@ least one uses `--upgrade`. Three of the twelve submissions passed.
 Registered packages installed most often are in `runtime_installs_registered.csv`; hosts fetched
 from are in `fetch_hosts.csv`.
 
+What the direct downloads fetch, counted over all submissions with the command in live code
+(accounts are not named here):
+
+| Source | Submissions | Users | Passed |
+| --- | --- | --- | --- |
+| `git clone` of NVIDIA's cutlass repository | 1,528 | 8 | 32 |
+| Prebuilt `.so` binaries from the releases of two personal GitHub accounts | 408 | 2 | 16 |
+| A profiler `.so` from a branch URL of an official ROCm repository | 399 | 1 | 6 |
+| Wheels fetched by URL from PyPI's file host | 241 | 1 | 152 |
+| `git clone` of a personal fork in place of upstream (four forks, summed) | 145 | not counted | not counted |
+| Wheels from an anonymous file host | 52 | 1 | 0 |
+
+The prebuilt binaries are native code that the runner loads without review. A text search found
+no checksum near those download URLs; that search was not a line-by-line read. Branch URLs and
+unpinned clones can change after a submission is written.
+
 ## 4. Where the unregistered names come from
 
 An independent reviewer read the context of 179 unregistered import names
