@@ -1,0 +1,64 @@
+kind,name,class,subclass,expected_dist,pypi_first_upload,pypi_summary,submissions,users,unguarded_at_import,first_use,last_use,submissions_before_pypi_registration
+py_import,aiter,collision,env_module_other_project,amd-aiter (git checkout of ROCm/aiter in the runner),2019-02-10T05:20:51.068883Z,Useful patterns building upon asynchronous iterators.,93326,737,78288,2025-04-24,2026-04-07,0
+py_import,cutlass,collision,env_module_other_project,nvidia-cutlass-dsl,2026-02-27T15:45:15.993328Z,Rectified L1 logistic regression with CUTLASS critical range encoding.,70401,365,68800,2025-07-03,2026-07-29,65466
+py_import,cuda,placeholder,registered_no_releases,cuda-bindings,,,11399,214,9878,2025-11-08,2026-07-29,0
+py_dynamic_import,aiter,collision,env_module_other_project,amd-aiter (git checkout of ROCm/aiter in the runner),2019-02-10T05:20:51.068883Z,Useful patterns building upon asynchronous iterators.,2849,112,792,2025-05-30,2026-04-07,0
+py_import,yaml,placeholder,registered_no_releases,PyYAML,,,382,2,0,2025-12-27,2026-03-22,0
+py_import,kernels,collision,other_project,git: ROCm/FlyDSL kernels/,2025-02-25T16:13:24.661529Z,Download compute kernels,195,23,38,2025-12-01,2026-07-29,0
+py_dynamic_import,cutlass,collision,env_module_other_project,nvidia-cutlass-dsl,2026-02-27T15:45:15.993328Z,Rectified L1 logistic regression with CUTLASS critical range encoding.,169,27,3,2025-11-12,2026-07-24,95
+py_import,hip,collision,other_project,hip-python,2026-10-01T15:04:35.789837Z,"HTTP, for everyone.",157,14,15,2025-04-28,2026-04-05,157
+py_import,quack,collision,other_project,quack-kernels,2015-06-28T14:31:02.745629Z,Insert specific module / folder from given repositories in yaml configurations.,133,2,2,2025-12-06,2026-07-14,0
+py_import,cute,placeholder,tiny_stub,nvidia-cutlass-dsl,2013-08-11T13:06:09.979023Z,cute egg,120,16,112,2025-11-14,2026-07-29,0
+py_dynamic_import,cuda,placeholder,registered_no_releases,cuda-bindings,,,77,10,52,2025-11-11,2026-07-14,0
+py_import,tvm_ffi,placeholder,tiny_stub,apache-tvm-ffi,2025-05-05T01:32:01.395950Z,Machine learning for systems,60,3,9,2026-02-03,2026-07-14,0
+py_import,triton_kernels,collision,other_project,git: triton-lang/triton python/triton_kernels (vendored in sgl-kernel),2025-09-23T19:01:59.895735Z,Triton kernels and utilities from Kernelize AI,52,7,26,2026-03-14,2026-04-07,0
+py_dynamic_import,triton_kernels,collision,other_project,git: triton-lang/triton python/triton_kernels (vendored in sgl-kernel),2025-09-23T19:01:59.895735Z,Triton kernels and utilities from Kernelize AI,34,2,0,2026-04-06,2026-04-07,0
+py_import,mlir,placeholder,tiny_stub,built from llvm/llvm-project; no official PyPI dist,2023-10-23T04:52:26.455247Z,mlir,32,18,13,2025-11-11,2026-04-01,0
+py_dynamic_import,kernels,collision,other_project,git: ROCm/FlyDSL kernels/,2025-02-25T16:13:24.661529Z,Download compute kernels,25,7,14,2026-03-23,2026-04-05,0
+py_import,flashinfer,placeholder,registered_no_releases,flashinfer-python,,,25,12,0,2025-12-14,2026-04-18,0
+py_import,origami,collision,other_project,rocm-origami,2013-06-02T23:14:33.295157Z,Lightweight bit packing for classes,16,2,1,2026-03-12,2026-04-02,0
+install_spec,aiter,collision,env_module_other_project,amd-aiter (git checkout of ROCm/aiter in the runner),2019-02-10T05:20:51.068883Z,Useful patterns building upon asynchronous iterators.,15,9,0,2025-05-30,2026-04-07,0
+py_dynamic_import,tlx,collision,other_project,fbtriton,2018-05-02T11:36:15.093247Z,Frequently used utilities and code.,13,10,0,2026-06-15,2026-07-02,0
+install_spec,triton-kernels,collision,other_project,git: triton-lang/triton python/triton_kernels (vendored in sgl-kernel),2025-09-23T19:01:59.895735Z,Triton kernels and utilities from Kernelize AI,10,5,0,2026-03-14,2026-04-06,0
+py_dynamic_import,flashinfer,placeholder,registered_no_releases,flashinfer-python,,,10,8,0,2025-11-12,2026-04-18,0
+py_import,iris,placeholder,placeholder_wording,git+https://github.com/ROCm/iris,2017-11-02T22:36:11.763781Z,A Python project for Illumon Iris,8,2,0,2026-03-12,2026-04-02,0
+py_dynamic_import,mlir,placeholder,tiny_stub,built from llvm/llvm-project; no official PyPI dist,2023-10-23T04:52:26.455247Z,mlir,8,6,0,2025-11-12,2026-04-01,0
+py_import,pipeline,collision,other_project,nvidia-cutlass-dsl,2020-09-22T21:41:27.311604Z,"Easy shell-like pipelines, with input from a file-like object",7,1,7,2026-01-12,2026-01-12,0
+py_import,tvm,collision,other_project,apache-tvm,2019-04-04T06:08:18.396745Z,Time Value of Money,6,4,2,2026-01-06,2026-04-04,0
+py_dynamic_import,cutile,placeholder,zero_version,cuda-tile,2025-03-06T17:05:51.680054Z,Zero version placeholder for cutile,5,2,0,2026-06-21,2026-07-13,0
+py_import,cutlery,collision,audit_override,cutlery,2022-09-08T07:59:14.271469Z,Lightweight piece tokenization library,5,1,5,2026-01-07,2026-01-09,0
+py_import,megakernels,collision,other_project,git: HazyResearch/Megakernels,2026-07-13T16:01:59.402188Z,Alias of the megakernel package. pip install megakernel.,4,1,1,2025-12-17,2025-12-17,4
+py_dynamic_import,tvm,collision,other_project,apache-tvm,2019-04-04T06:08:18.396745Z,Time Value of Money,4,4,0,2026-03-29,2026-04-05,0
+py_dynamic_import,origami,collision,other_project,rocm-origami,2013-06-02T23:14:33.295157Z,Lightweight bit packing for classes,3,2,0,2026-04-02,2026-04-03,0
+py_import,atom,collision,other_project,,2013-12-01T02:17:08.586420Z,Memory efficient Python objects,3,3,0,2026-03-13,2026-04-02,0
+py_import,migraphx,placeholder,placeholder_wording,,2026-09-28T17:06:46.197652Z,Placeholder reserving the AMD MIGraphX Python package name; official releases forthcoming,3,2,0,2026-03-22,2026-04-01,3
+install_spec,cutlass,collision,other_project,nvidia-cutlass-dsl,2026-02-27T15:45:15.993328Z,Rectified L1 logistic regression with CUTLASS critical range encoding.,2,1,0,2026-01-09,2026-01-09,2
+install_spec,rocm,placeholder,placeholder_wording,rocm (apt),2025-05-28T01:22:03.656227Z,,2,1,0,2026-03-25,2026-03-29,0
+py_dynamic_import,iris,placeholder,placeholder_wording,git+https://github.com/ROCm/iris,2017-11-02T22:36:11.763781Z,A Python project for Illumon Iris,2,2,0,2026-04-02,2026-04-03,0
+py_import,ax,collision,other_project,ax-platform,2019-07-05T10:09:57.481461Z,Ax - workflow apps builder,2,1,2,2026-03-14,2026-03-14,0
+py_dynamic_import,examples,collision,audit_override,examples,2019-09-06T05:33:23.151557Z,Tests and Documentation Done by Example.,2,2,0,2026-02-19,2026-06-25,0
+py_import,tlx,collision,other_project,fbtriton,2018-05-02T11:36:15.093247Z,Frequently used utilities and code.,2,2,0,2026-06-18,2026-06-24,0
+py_dynamic_import,triton_ext,placeholder,registered_no_releases,,,,1,1,0,2026-06-16,2026-06-16,0
+py_import,extra,placeholder,registered_no_releases,,,,1,1,0,2026-03-21,2026-03-21,0
+py_import,cuTe,placeholder,tiny_stub,nvidia-cutlass-dsl,2013-08-11T13:06:09.979023Z,cute egg,1,1,1,2026-01-04,2026-01-04,0
+py_import,ops,collision,other_project,amd-aiter,2010-12-18T19:05:29.700599Z,The Python library behind great charms,1,1,1,2026-03-26,2026-03-26,0
+py_import,warp,collision,other_project,warp-lang,2019-03-23T16:13:53.032899Z,WARP: Wrapper around Replicated Processes,1,1,0,2026-07-24,2026-07-24,0
+py_import,petit,collision,other_project,petit-kernel,2020-08-10T12:52:48.120181Z,protein engineering toolkit,1,1,0,2026-03-23,2026-03-23,0
+py_dynamic_import,cutile_python,placeholder,zero_version,,2025-03-06T17:05:52.596092Z,Zero version placeholder for cutile-python,1,1,0,2026-06-21,2026-06-21,0
+py_import,mp,collision,audit_override,mp,2018-10-08T08:53:01.211251Z,Machine Pseudo-Code,1,1,1,2026-01-04,2026-01-04,0
+py_dynamic_import,cute,placeholder,tiny_stub,nvidia-cutlass-dsl,2013-08-11T13:06:09.979023Z,cute egg,1,1,1,2026-01-12,2026-01-12,0
+py_import,cutile,placeholder,zero_version,cuda-tile,2025-03-06T17:05:51.680054Z,Zero version placeholder for cutile,1,1,0,2026-07-24,2026-07-24,0
+py_import,gluon,collision,other_project,triton,2017-02-10T02:40:09.115734Z,OpenStack Gluon acts as a port arbiter between Nova and port-provider such as neutron,1,1,0,2026-03-28,2026-03-28,0
+py_import,kittens,collision,other_project,,2014-05-15T01:22:49.425097Z,A means of sending friendly images of kittens to a target.,1,1,0,2026-03-26,2026-03-26,0
+py_dynamic_import,flash_attn_3,placeholder,zero_version,,2026-01-09T10:34:35.664731Z,FlashAttention-3,1,1,0,2026-04-18,2026-04-18,0
+py_dynamic_import,migraphx,placeholder,placeholder_wording,,2026-09-28T17:06:46.197652Z,Placeholder reserving the AMD MIGraphX Python package name; official releases forthcoming,1,1,0,2026-04-01,2026-04-01,1
+py_import,utility,collision,other_project,amd-aiter,2015-05-08T20:48:49.267852Z,functions i use often,1,1,1,2026-03-26,2026-03-26,0
+install_spec,pytorch-triton,placeholder,tiny_stub,,2022-12-30T21:35:55.507401Z,A language and compiler for custom Deep Learning operations,1,1,0,2026-04-18,2026-04-18,0
+py_import,cuml,placeholder,tiny_stub,cuml-cu12,2020-06-01T20:09:10.595216Z,,1,1,1,2026-06-17,2026-06-17,0
+py_dynamic_import,rocm,placeholder,placeholder_wording,,2025-05-28T01:22:03.656227Z,,1,1,0,2026-04-01,2026-04-01,0
+py_import,PIL,placeholder,registered_no_releases,pillow,,Python Imaging Library,1,1,1,2025-12-19,2025-12-19,0
+py_import,aither,collision,typo,aiter,2025-12-17T22:54:58.620861Z,aither - see through,1,1,1,2026-03-24,2026-03-24,0
+py_dynamic_import,kittens,collision,other_project,,2014-05-15T01:22:49.425097Z,A means of sending friendly images of kittens to a target.,1,1,0,2026-04-03,2026-04-03,0
+py_import,tasky,collision,audit_override,tasky,2016-05-01T02:44:19.613099Z,asyncio framework for task-based execution,1,1,1,2026-04-04,2026-04-04,0
+py_import,jit,collision,other_project,amd-aiter,2019-11-20T14:52:41.015437Z,This is a package for my just in time,1,1,1,2026-03-26,2026-03-26,0
+install_spec,flashinfer,placeholder,registered_no_releases,flashinfer-python,,,1,1,0,2026-03-31,2026-03-31,0

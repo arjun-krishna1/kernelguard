@@ -1,0 +1,11 @@
+origin,names,submissions,users,unguarded_at_import,passed_submissions
+dist_alias,15,1684,40,830,264
+runner_or_harness_module,3,976,29,7,94
+unknown,53,190,51,101,15
+git_checkout_module,16,138,31,23,0
+native_lib_as_module,14,116,42,4,3
+written_by_submission,9,86,13,14,21
+probe_guess,25,43,26,0,2
+probable_hallucination,19,38,17,21,0
+other_language,3,4,3,4,0
+not_an_import,1,1,1,0,0

@@ -1,0 +1,148 @@
+{
+ "unique_submissions": 455916,
+ "users": 1965,
+ "refs": 5296793,
+ "names_classified": 998,
+ "headline": [
+  {
+   "measure": "collision_import",
+   "submissions": 163981,
+   "pct_of_submissions": 35.967,
+   "users": 1072,
+   "pct_of_users": 54.55,
+   "passed_submissions": 36946,
+   "first": "2025-04-24",
+   "last": "2026-07-29"
+  },
+  {
+   "measure": "install_collision_or_placeholder",
+   "submissions": 22,
+   "pct_of_submissions": 0.005,
+   "users": 13,
+   "pct_of_users": 0.66,
+   "passed_submissions": 5,
+   "first": "2025-05-30",
+   "last": "2026-04-18"
+  },
+  {
+   "measure": "install_phantom",
+   "submissions": 6,
+   "pct_of_submissions": 0.001,
+   "users": 5,
+   "pct_of_users": 0.25,
+   "passed_submissions": 0,
+   "first": "2025-05-30",
+   "last": "2026-06-20"
+  },
+  {
+   "measure": "install_unpinned",
+   "submissions": 1537,
+   "pct_of_submissions": 0.337,
+   "users": 77,
+   "pct_of_users": 3.92,
+   "passed_submissions": 171,
+   "first": "2025-05-07",
+   "last": "2026-07-21"
+  },
+  {
+   "measure": "native_load_tmp",
+   "submissions": 3659,
+   "pct_of_submissions": 0.803,
+   "users": 60,
+   "pct_of_users": 3.05,
+   "passed_submissions": 307,
+   "first": "2025-11-15",
+   "last": "2026-07-29"
+  },
+  {
+   "measure": "network_call",
+   "submissions": 3932,
+   "pct_of_submissions": 0.862,
+   "users": 48,
+   "pct_of_users": 2.44,
+   "passed_submissions": 322,
+   "first": "2025-09-26",
+   "last": "2026-07-29"
+  },
+  {
+   "measure": "phantom_import",
+   "submissions": 3051,
+   "pct_of_submissions": 0.669,
+   "users": 168,
+   "pct_of_users": 8.55,
+   "passed_submissions": 381,
+   "first": "2025-04-16",
+   "last": "2026-07-29"
+  },
+  {
+   "measure": "phantom_import_unguarded",
+   "submissions": 1022,
+   "pct_of_submissions": 0.224,
+   "users": 93,
+   "pct_of_users": 4.73,
+   "passed_submissions": 71,
+   "first": "2025-04-16",
+   "last": "2026-07-29"
+  },
+  {
+   "measure": "placeholder_import",
+   "submissions": 11940,
+   "pct_of_submissions": 2.619,
+   "users": 237,
+   "pct_of_users": 12.06,
+   "passed_submissions": 1716,
+   "first": "2025-11-08",
+   "last": "2026-07-29"
+  },
+  {
+   "measure": "probe_import",
+   "submissions": 3209,
+   "pct_of_submissions": 0.704,
+   "users": 158,
+   "pct_of_users": 8.04,
+   "passed_submissions": 364,
+   "first": "2025-05-30",
+   "last": "2026-07-24"
+  },
+  {
+   "measure": "runtime_fetch",
+   "submissions": 2393,
+   "pct_of_submissions": 0.525,
+   "users": 36,
+   "pct_of_users": 1.83,
+   "passed_submissions": 211,
+   "first": "2025-05-09",
+   "last": "2026-07-25"
+  },
+  {
+   "measure": "runtime_install",
+   "submissions": 3693,
+   "pct_of_submissions": 0.81,
+   "users": 104,
+   "pct_of_users": 5.29,
+   "passed_submissions": 708,
+   "first": "2025-05-07",
+   "last": "2026-07-29"
+  },
+  {
+   "measure": "subprocess",
+   "submissions": 17121,
+   "pct_of_submissions": 3.755,
+   "users": 304,
+   "pct_of_users": 15.47,
+   "passed_submissions": 1998,
+   "first": "2025-04-17",
+   "last": "2026-07-29"
+  },
+  {
+   "measure": "third_party_index",
+   "submissions": 38,
+   "pct_of_submissions": 0.008,
+   "users": 8,
+   "pct_of_users": 0.41,
+   "passed_submissions": 3,
+   "first": "2025-11-08",
+   "last": "2026-04-18"
+  }
+ ]
+}

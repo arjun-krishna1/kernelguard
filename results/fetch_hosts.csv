@@ -1,0 +1,14 @@
+kind,host,submissions,users,passed_submissions
+shell_fetch,github.com,2022,24,57
+install_vcs,files.pythonhosted.org,241,1,152
+install_vcs,github.com,70,14,2
+shell_fetch,i.desu.si,52,1,0
+install_index,ai.cuhk.edu.cn,18,1,0
+install_index,dl.modular.com,10,1,0
+install_index,download.pytorch.org,8,4,2
+shell_fetch,raw.githubusercontent.com,4,2,0
+shell_fetch,repo.radeon.com,4,2,0
+shell_fetch,pypi.org,2,2,0
+shell_fetch,developer.download.nvidia.com,2,1,0
+install_index,huggingface.github.io,1,1,1
+install_index,tile-ai.github.io,1,1,0
